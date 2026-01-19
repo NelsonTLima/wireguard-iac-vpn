@@ -1,0 +1,41 @@
+# vagrant
+
+.vagrant/
+
+# Terraform
+
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+terraform.tfvars
+
+# Ansible
+
+.ansible/
+**/.ansible/
+
+# Project conf
+
+debug/
+
+# Generated inventory
+
+inventory.yaml
+
+# Python
+
+.venv/
+
+# vim
+
+*.swp
+
+# MacOs
+
+.DS_Store
+
+# Wireguard
+
+wireguard/*
+!wireguard/
+!wireguard/example*

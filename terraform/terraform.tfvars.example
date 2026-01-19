@@ -1,0 +1,5 @@
+aws_secret_key = "<YOUR SECRET KEY>"
+aws_access_key = "<YOUR ACCESS KEY>"
+private_key_path = "<SERVER'S SSH PRIVATE KEY PATH>"
+ssh_user = "<YOUR USERNAME>"
+domain = "<SERVER'S DOMAIN NAME>"

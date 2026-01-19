@@ -1,0 +1,13 @@
+# vi: ft=yaml.ansible
+---
+- name: Playbook Ansible
+  hosts: all
+  vars:
+    timezone: America/Recife
+    domain: nelsontlima.com
+    hostname: nl.us.vpn
+  roles:
+    # Comment roles if you need to skip them.
+    - configure-system
+    - install-wireguard
+    - hardening
